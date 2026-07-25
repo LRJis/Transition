@@ -1,0 +1,9 @@
+# 密钥(由 deploy_ssh.py 生成, 含 FRPS_TOKEN/PC_PUBKEY, 不入库)
+secrets.json
+
+# 运行时产物(可重新运行得到)
+bin/
+*.log
+_kremote_*
+_kremote_out/
+_kremote_persist/
