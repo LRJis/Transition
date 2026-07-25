@@ -1,0 +1,11 @@
+{
+  "entry": "main.py",
+  "ignore": ["_local_out", "smoke_log.txt", "_trainer_tmp"],
+  "metadata": {
+    "gpu": "gpu",
+    "internet": true,
+    "accelerator": "NvidiaTeslaT4",
+    "upload_mode": "relay"
+  },
+  "persist": ["transformer_model/*", "result.json"]
+}
