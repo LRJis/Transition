@@ -1,0 +1,11 @@
+{
+  "entry": "main.py",
+  "ignore": [],
+  "metadata": {
+    "gpu": "gpu",
+    "internet": true,
+    "accelerator": "NvidiaTeslaT4",
+    "upload_mode": "relay"
+  },
+  "persist": ["results.txt"]
+}
